@@ -1,6 +1,6 @@
 {
   "payload": {
-    "generatedAt": "2026-11-10T02:20:57.991Z",
+    "generatedAt": "2026-12-25T20:15:00Z",
     "id": "ai-buddy-official",
     "packages": [
       {
@@ -5244,6 +5244,467 @@
           "version": "1.0.3"
         },
         "publishedAt": "2026-11-10T02:20:57.991Z"
+      },
+      {
+        "archive": {
+          "bytes": 248900,
+          "sha256": "b7afbe2bb1ea271ad6bd75b22682ac97f26931cc8d1c33aa8453eec3872adb0d",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy-Voice/releases/download/v1.0.7/ai-buddy.voice-shared-runtime-1.0.7.zip"
+        },
+        "manifest": {
+          "activationEvents": [],
+          "apiRange": "^1.0.0",
+          "appRange": ">=2.1.1",
+          "arch": "x64",
+          "author": "lXiaoSel1",
+          "capabilities": [],
+          "category": "voice",
+          "compatibleDataVersions": [
+            1
+          ],
+          "dataSchemaVersion": 1,
+          "dependencies": {},
+          "description": "两种语音引擎共用的识别、云配音 worker 与运行协议；自动管理的内部依赖。",
+          "entry": "asr_worker.py",
+          "files": [
+            {
+              "bytes": 4490,
+              "path": "asr.py",
+              "sha256": "19ddc7b7ffa1e3d58614caecbe26df94efe93ae9793166d972acbb398b7ba2e9"
+            },
+            {
+              "bytes": 1698,
+              "path": "asr_worker.py",
+              "sha256": "7401a00522cff5ade2f00853d1edd2b20c10b1e6c47f75810c6809556b1926f8"
+            },
+            {
+              "bytes": 1873,
+              "path": "ASSET-NOTICES.md",
+              "sha256": "15ab6d9d5536fdab4762367daeb62fb41f60cf7268d457cf2d8744bc4e9ca35e"
+            },
+            {
+              "bytes": 675616,
+              "path": "assets.json",
+              "sha256": "36402e36a0e3249db75d6d93995bfd696f1759b0c1c8620300ab8a3df92b5eee"
+            },
+            {
+              "bytes": 14048,
+              "path": "cloud_speech.py",
+              "sha256": "c943cf188f61e131dc9a40da622a5fabb044cdbd250830409a97df89bb48fd63"
+            },
+            {
+              "bytes": 251444,
+              "path": "downloads.json",
+              "sha256": "8d6e870ecb95054e55a1e7454e9b129d024ebd77dd2980aa3f1edceb5ed6838a"
+            },
+            {
+              "bytes": 13663,
+              "path": "LICENSE.md",
+              "sha256": "743e12419085102e444fd36c1df870d9fcd64badcc03cc551ae0fae81f517b3a"
+            },
+            {
+              "bytes": 2921,
+              "path": "worker_protocol.py",
+              "sha256": "204769ac9411983c6522402a6f0b8b5fce74519a6675ad07bbf152925afc2455"
+            }
+          ],
+          "id": "ai-buddy.voice-shared-runtime",
+          "kind": "runtime",
+          "license": "Apache-2.0 + Commons Clause",
+          "name": "AI Buddy 共享语音运行依赖",
+          "platform": "win32",
+          "schemaVersion": 1,
+          "version": "1.0.7"
+        },
+        "publishedAt": "2026-12-25T20:15:00Z"
+      },
+      {
+        "archive": {
+          "bytes": 7687324,
+          "sha256": "28a085375025009f05c911865aa63f3240284c4fb92765932cf8d7f84dd3d53f",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy-Voice/releases/download/v1.0.7/ai-buddy.voice-breeze-1.0.7.zip"
+        },
+        "manifest": {
+          "activationEvents": [
+            "onCommand:voice.breeze"
+          ],
+          "apiRange": "^1.0.0",
+          "appRange": ">=2.1.1",
+          "arch": "x64",
+          "author": "lXiaoSel1",
+          "capabilities": [
+            "commands.register"
+          ],
+          "category": "voice",
+          "compatibleDataVersions": [
+            1
+          ],
+          "dataSchemaVersion": 1,
+          "dependencies": {
+            "ai-buddy.voice-shared-runtime": "1.0.7"
+          },
+          "description": "Breeze 2 BF16 快启版，支持多角色轮读和参考音色缓存。需兼容的 NVIDIA 显卡和充足显存。",
+          "entry": "entry.mjs",
+          "files": [
+            {
+              "bytes": 2061,
+              "path": "ASSET-NOTICES.md",
+              "sha256": "00468b914facbad8130a7cf9d63c6cd5aac6e20d47708266883148b6a163eeb5"
+            },
+            {
+              "bytes": 5152097,
+              "path": "assets.json",
+              "sha256": "2ac28cbb5632d3fcd250536fa30710ff2539d4ffda0235fa35a74aad3a212d37"
+            },
+            {
+              "bytes": 187375,
+              "path": "b0-modules.txt",
+              "sha256": "7d2c0b377a346ae1cd287fab525a77d2538f6189094b44f76c066c7a629de36c"
+            },
+            {
+              "bytes": 2519,
+              "path": "b0_admission.py",
+              "sha256": "b1a9bfe63bd96c3f584dbf5459d707d30177a8565f3b8fb93049fc5e9d7c3e3a"
+            },
+            {
+              "bytes": 2327,
+              "path": "b0_groups.py",
+              "sha256": "35f2cc1116b80fca283e9ec5b5038416d090e17c399c4df4ac4be3d993fef0b4"
+            },
+            {
+              "bytes": 3217,
+              "path": "b0_placement.py",
+              "sha256": "f9790589207bd0742141737bb2fa76a1a6f2e1a652cd06407f50c45cd4eae34e"
+            },
+            {
+              "bytes": 3586,
+              "path": "b0_reference.py",
+              "sha256": "1063a7ad0f4d686f6f0d571567e8b3da3bbad5dac02334669af9f27370ae7f58"
+            },
+            {
+              "bytes": 5624,
+              "path": "b0_start.py",
+              "sha256": "2715ba2f2aa44f8aa70e82f23c514f34aa4d3abc92614c35bb6713778e4b66d8"
+            },
+            {
+              "bytes": 7428,
+              "path": "breeze_worker.py",
+              "sha256": "6f563cb8d1fc573fce1a5a1ad46d157505d7fc35b80b21079946764db2056199"
+            },
+            {
+              "bytes": 809,
+              "path": "cadence.py",
+              "sha256": "67fb5c4740e231252245d72e01e34e4bd9cda189014c7661cd6baa80b674978f"
+            },
+            {
+              "bytes": 2159095,
+              "path": "downloads.json",
+              "sha256": "f63179fa70ab90723df79fa58bbc3557b3e1da5119e703a8d78f3d2a2c8ee467"
+            },
+            {
+              "bytes": 279,
+              "path": "entry.mjs",
+              "sha256": "d28fabfa5ebbd013e0b1fd3a05e1cd7c99ebb26a5d29455a6236100913de476a"
+            },
+            {
+              "bytes": 13663,
+              "path": "LICENSE.md",
+              "sha256": "743e12419085102e444fd36c1df870d9fcd64badcc03cc551ae0fae81f517b3a"
+            },
+            {
+              "bytes": 703470,
+              "path": "presets/audio/chatgpt-calm.wav",
+              "sha256": "14908ee642e93fb5172a9cabdcd8353b2fce8f4efb4857ad04dabb4e07af818d"
+            },
+            {
+              "bytes": 640776,
+              "path": "presets/audio/claude-calm.wav",
+              "sha256": "7a5c0c5de385a039e59fecc18fb408d9663de49cd423cc10fcb05109dd5b97b3"
+            },
+            {
+              "bytes": 585604,
+              "path": "presets/audio/deepseek-calm.wav",
+              "sha256": "4f2cc378b6252edcd45f1c455493874235ed642c6daae49f6c292e374293bd6c"
+            },
+            {
+              "bytes": 734816,
+              "path": "presets/audio/gemini-calm.wav",
+              "sha256": "3b51ab677546c2491f7ff02eaecc28412165225e16561daf7e8861226a8188c4"
+            },
+            {
+              "bytes": 702216,
+              "path": "presets/audio/glm-calm.wav",
+              "sha256": "d7cb00798fc78dec9ceb9f9ff1b238aaaa3055c01a1b19a54f448039acd2e974"
+            },
+            {
+              "bytes": 684662,
+              "path": "presets/audio/grok-calm.wav",
+              "sha256": "1387e15bf8cb599b8c12aef7737149df22ebfc33900d5fc7c8667df4346d2334"
+            },
+            {
+              "bytes": 672122,
+              "path": "presets/audio/hunyuan-calm.wav",
+              "sha256": "008150757eeeec5759514c91fa2c072157fbbe04190e8ea9b0919e0d3a99e2f2"
+            },
+            {
+              "bytes": 634506,
+              "path": "presets/audio/kimi-calm.wav",
+              "sha256": "1c34dce6285284f105ee86cf5b9c15a7593250443e7d5507066bbef55c78494e"
+            },
+            {
+              "bytes": 688422,
+              "path": "presets/audio/minimax-calm.wav",
+              "sha256": "af7cc7ff5324e5b5db4af371ee4e3a23fba5080575dd36add85e3bd0c558af84"
+            },
+            {
+              "bytes": 734816,
+              "path": "presets/audio/qwen-calm.wav",
+              "sha256": "c116003389917914d01c81bd18815f1f0216b181a5aaac1a45b81fc413f57d85"
+            },
+            {
+              "bytes": 738578,
+              "path": "presets/audio/seed-calm.wav",
+              "sha256": "2b21b9c2b878162096875ea6add714caa6723202dbf98d2c91a22b1dc7f181d8"
+            },
+            {
+              "bytes": 10934,
+              "path": "presets/index.json",
+              "sha256": "a81131e31a072497ac5b27caccd4bb19a3cf2818af963bcee8b0ff198dd21805"
+            }
+          ],
+          "id": "ai-buddy.voice-breeze",
+          "kind": "plugin",
+          "license": "Apache-2.0 + Commons Clause",
+          "name": "Breeze 语音",
+          "platform": "win32",
+          "schemaVersion": 1,
+          "version": "1.0.7"
+        },
+        "publishedAt": "2026-12-25T20:15:00Z"
+      },
+      {
+        "archive": {
+          "bytes": 9092615,
+          "sha256": "e5d27450bf293e5f4663c79fb3ab4e773337b9d374164a1ffcb74ece01f5c284",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy-Voice/releases/download/v1.0.7/ai-buddy.voice-gpt-sovits-1.0.7.zip"
+        },
+        "manifest": {
+          "activationEvents": [
+            "onCommand:voice.gpt-sovits"
+          ],
+          "apiRange": "^1.0.0",
+          "appRange": ">=2.1.1",
+          "arch": "x64",
+          "author": "lXiaoSel1",
+          "capabilities": [
+            "commands.register"
+          ],
+          "category": "voice",
+          "compatibleDataVersions": [
+            1
+          ],
+          "dataSchemaVersion": 1,
+          "dependencies": {
+            "ai-buddy.voice-shared-runtime": "1.0.7"
+          },
+          "description": "GPT-SoVITS V5 Turbo，Vulkan 加速、FP16 和多角色参考缓存。首次使用需下载新版组件。",
+          "entry": "entry.mjs",
+          "files": [
+            {
+              "bytes": 2061,
+              "path": "ASSET-NOTICES.md",
+              "sha256": "00468b914facbad8130a7cf9d63c6cd5aac6e20d47708266883148b6a163eeb5"
+            },
+            {
+              "bytes": 85437,
+              "path": "assets.json",
+              "sha256": "0d10a977f2e1b6bbfe3d4d688f4eca22c37455eb8739dcd49ca4d48eaf2b9327"
+            },
+            {
+              "bytes": 22362,
+              "path": "downloads.json",
+              "sha256": "204b0f86b9c5f750c1e4b52897ccebd48b97c67e7de8d7069353e670ee08a486"
+            },
+            {
+              "bytes": 288,
+              "path": "entry.mjs",
+              "sha256": "b8d6156541d74a7d030e9a49ba23881cf9025492dc66427773ec412acf1bdb66"
+            },
+            {
+              "bytes": 1084,
+              "path": "G3-NOTICES/LICENSE.txt",
+              "sha256": "36f2fe6c17bf66273d814f0d342cdd9446311d6541f483a22bf16e2a883e8958"
+            },
+            {
+              "bytes": 11356,
+              "path": "G3-NOTICES/licenses/G2PW-LICENSE.txt",
+              "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+            },
+            {
+              "bytes": 1092,
+              "path": "G3-NOTICES/licenses/GAG-LICENSE.txt",
+              "sha256": "0e025b605d2e73798c5496dbb8337b83e3a32f04d79f30b2417604eb8a74d10e"
+            },
+            {
+              "bytes": 1086,
+              "path": "G3-NOTICES/licenses/GPT-SoVITS-LICENSE.txt",
+              "sha256": "eed809f99380a02c5ce389f8984c8af3570554e12ef38d072361471943c7ce22"
+            },
+            {
+              "bytes": 1488,
+              "path": "G3-NOTICES/ORIGIN.md",
+              "sha256": "f808be32fa993eee9789bbe10bfffd1add50e8853a6b90b29ca4cb757c04b121"
+            },
+            {
+              "bytes": 1896,
+              "path": "G3-NOTICES/THIRD_PARTY_NOTICES.md",
+              "sha256": "01d7d9dca0d5b58775020d6b90637cc9e3b7702d16100d00e998bf1aa9e5c7bc"
+            },
+            {
+              "bytes": 1085789,
+              "path": "g3-selection.json",
+              "sha256": "8a61fbc3dadd9fce01b26a256dc6252b340f1b45840363b3332a9c803d4c8646"
+            },
+            {
+              "bytes": 5190,
+              "path": "g3_assets.py",
+              "sha256": "604994b609d077a0120e4d88c20efc0aa37f23b5e81a72b643dee7c1bca6c93c"
+            },
+            {
+              "bytes": 13567,
+              "path": "gpt_worker.py",
+              "sha256": "baef979c3eaadefa038cd1d4882f4c989447984f818f2d10bc8afc3b076632a6"
+            },
+            {
+              "bytes": 13663,
+              "path": "LICENSE.md",
+              "sha256": "743e12419085102e444fd36c1df870d9fcd64badcc03cc551ae0fae81f517b3a"
+            },
+            {
+              "bytes": 280844,
+              "path": "presets/audio/chatgpt-calm.wav",
+              "sha256": "07e6003af297b2ab78fbbdb673a72e185c12827755e6d5574ca934ac11857219"
+            },
+            {
+              "bytes": 703470,
+              "path": "presets/audio/chatgpt-cloud.wav",
+              "sha256": "14908ee642e93fb5172a9cabdcd8353b2fce8f4efb4857ad04dabb4e07af818d"
+            },
+            {
+              "bytes": 248684,
+              "path": "presets/audio/claude-calm.wav",
+              "sha256": "b7d16ea69f7c533370e94847079cc291b6cb147e499fa83f0ce59afe0676264e"
+            },
+            {
+              "bytes": 640776,
+              "path": "presets/audio/claude-cloud.wav",
+              "sha256": "7a5c0c5de385a039e59fecc18fb408d9663de49cd423cc10fcb05109dd5b97b3"
+            },
+            {
+              "bytes": 321548,
+              "path": "presets/audio/deepseek-calm.wav",
+              "sha256": "0cfbfd74c4733d61aec445e39a76acdd59ca8226e8d1f26561695f4c95319492"
+            },
+            {
+              "bytes": 585604,
+              "path": "presets/audio/deepseek-cloud.wav",
+              "sha256": "4f2cc378b6252edcd45f1c455493874235ed642c6daae49f6c292e374293bd6c"
+            },
+            {
+              "bytes": 426764,
+              "path": "presets/audio/gemini-calm.wav",
+              "sha256": "cfc05fb063a8657e4e2f302ed9ed1901577413bdb50fd3e5b73e761d7d059a47"
+            },
+            {
+              "bytes": 734816,
+              "path": "presets/audio/gemini-cloud.wav",
+              "sha256": "3b51ab677546c2491f7ff02eaecc28412165225e16561daf7e8861226a8188c4"
+            },
+            {
+              "bytes": 361004,
+              "path": "presets/audio/glm-calm.wav",
+              "sha256": "0b2dc95c7c1f2b136fff28dfd3b121539457020b38fa2709df6a88e7a0bcbd5e"
+            },
+            {
+              "bytes": 702216,
+              "path": "presets/audio/glm-cloud.wav",
+              "sha256": "d7cb00798fc78dec9ceb9f9ff1b238aaaa3055c01a1b19a54f448039acd2e974"
+            },
+            {
+              "bytes": 414284,
+              "path": "presets/audio/grok-calm.wav",
+              "sha256": "c1075a94be2d44ba61c3bf2b1dd762b7b224ebaac1fff1cf96921f9cdf859147"
+            },
+            {
+              "bytes": 684662,
+              "path": "presets/audio/grok-cloud.wav",
+              "sha256": "1387e15bf8cb599b8c12aef7737149df22ebfc33900d5fc7c8667df4346d2334"
+            },
+            {
+              "bytes": 255884,
+              "path": "presets/audio/hunyuan-calm.wav",
+              "sha256": "11082632c7a50c4b42355f2c5bfaaaf6942951b73d64d837843fbde55e4a5900"
+            },
+            {
+              "bytes": 672122,
+              "path": "presets/audio/hunyuan-cloud.wav",
+              "sha256": "008150757eeeec5759514c91fa2c072157fbbe04190e8ea9b0919e0d3a99e2f2"
+            },
+            {
+              "bytes": 224684,
+              "path": "presets/audio/kimi-calm.wav",
+              "sha256": "81ba9eaab5e943b2e461c1debc7332f529b5b4d58a9024b6686e0b40c7e9d93e"
+            },
+            {
+              "bytes": 634506,
+              "path": "presets/audio/kimi-cloud.wav",
+              "sha256": "1c34dce6285284f105ee86cf5b9c15a7593250443e7d5507066bbef55c78494e"
+            },
+            {
+              "bytes": 367724,
+              "path": "presets/audio/minimax-calm.wav",
+              "sha256": "203e69d5d1bdf5939ae8da14675a0963bb5bf3a680efd3071b676e1a680cbd93"
+            },
+            {
+              "bytes": 688422,
+              "path": "presets/audio/minimax-cloud.wav",
+              "sha256": "af7cc7ff5324e5b5db4af371ee4e3a23fba5080575dd36add85e3bd0c558af84"
+            },
+            {
+              "bytes": 173084,
+              "path": "presets/audio/qwen-calm.wav",
+              "sha256": "8a01c7a9b266dec420681b917243406ad35987057e761a4721a825ed49964e1d"
+            },
+            {
+              "bytes": 734816,
+              "path": "presets/audio/qwen-cloud.wav",
+              "sha256": "c116003389917914d01c81bd18815f1f0216b181a5aaac1a45b81fc413f57d85"
+            },
+            {
+              "bytes": 420524,
+              "path": "presets/audio/seed-calm.wav",
+              "sha256": "ec9e3d58eb5cfc839d294c9c1eb7c9f2d39ff6a9ad8d223eff143dcd8a3e85d8"
+            },
+            {
+              "bytes": 738578,
+              "path": "presets/audio/seed-cloud.wav",
+              "sha256": "2b21b9c2b878162096875ea6add714caa6723202dbf98d2c91a22b1dc7f181d8"
+            },
+            {
+              "bytes": 9974,
+              "path": "presets/index.json",
+              "sha256": "f5290e6ddfb4895b0a4b398f09d02684c701cf2c3228708bdad7a6f4f641b851"
+            }
+          ],
+          "id": "ai-buddy.voice-gpt-sovits",
+          "kind": "plugin",
+          "license": "Apache-2.0 + Commons Clause",
+          "name": "GPT-SoVITS 语音",
+          "platform": "win32",
+          "schemaVersion": 1,
+          "version": "1.0.7"
+        },
+        "publishedAt": "2026-12-25T20:15:00Z"
       }
     ],
     "schemaVersion": 1
@@ -5251,6 +5712,6 @@
   "signature": {
     "algorithm": "sshsig",
     "keyId": "ai-buddy-release",
-    "value": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgUuYWgCA5p99MsDA0n5TW/QwriJ\npMdsxn4GNqJ1WVrTkAAAAXYWktYnVkZHktcGx1Z2luLWNhdGFsb2cAAAAAAAAABnNoYTUx\nMgAAAFMAAAALc3NoLWVkMjU1MTkAAABAy6YGB9keEcA6tlLiVOGC0xfYNJ744frqNh6OqY\n0+Kemadvy9lBBzMzSfa6sW+WVNfQQ2j38BML//8etenA8lDg==\n-----END SSH SIGNATURE-----\n"
+    "value": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgUuYWgCA5p99MsDA0n5TW/QwriJ\npMdsxn4GNqJ1WVrTkAAAAXYWktYnVkZHktcGx1Z2luLWNhdGFsb2cAAAAAAAAABnNoYTUx\nMgAAAFMAAAALc3NoLWVkMjU1MTkAAABABwykr4qsIyP2fJTRuQDg26umhRb04dAtUrs9vp\nZaPNkHXsfVFu17n5BHws6gOorJIVhnZ6mGJ2CjyTDWjZO5Bg==\n-----END SSH SIGNATURE-----\n"
   }
 }
